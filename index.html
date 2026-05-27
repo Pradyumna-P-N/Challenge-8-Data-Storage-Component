@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=BJCree&family=Caveat&family=Karla:ital,wght@0,200..800;1,200..800&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=PT+Serif&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | Fylo data storage component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    body{
+      background-color: hsl(229, 57%, 11%);
+    }
+    .container{
+      display: grid;
+      grid-template-columns: 1fr;
+      grid-template-rows: 1fr;
+      padding: 40px;
+      gap: 50px;
+      color: white;
+    }
+    .shape{
+      background-color: hsl(228, 56%, 26%);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      padding: 20px;
+      margin-bottom: 10px;
+      border-top-right-radius: 100px;
+      height: 30vh;
+      width: 80%;
+      
+    }
+    .document, .folder, .upload{
+      background-color: hsl(229, 57%, 11%);
+      padding: 3px;
+      border-radius: 5%;
+      width: 100px;
+      height: 25px;
+    }
+    .lined{
+      display: flex;
+      flex-direction: row;
+      align-items: end;
+      gap: 10px;
+      width: 25%;
+    }
+    .horizontal{
+      display: flex;
+      flex-direction: column;
+      background-color: hsl(228, 56%, 26%);
+      margin-top: 10px;
+      padding: 20px;
+      width: 80%;
+    }
+
+    .bar{
+      background-color: black;
+      width: 100%;
+      border-radius: 999px;
+    }
+    .bar > .pink{
+      gap: 0;
+      background-color: pink;
+      width: 70%;
+      color: white;
+      border-radius: 999px;
+    }
+    .pink{
+      display: flex;
+      flex-direction: column;
+      align-items: end;
+      padding:3px
+    }
+    .pink .white{
+      background-color: white;
+      width: 10%;
+      border-radius: 50%;
+    }
+    .space{
+      display: flex;
+      flex-direction: row;
+      align-items: start;
+      justify-content: space-between;
+      width: 100%;
+    }
+    .box{
+      background-color: white;
+      width: 40%;
+      border-radius: 50px;
+      display: grid;
+      align-self: center;
+      color: black;
+      padding: 10px;
+      font-size: 14px;
+    }
+    span{
+      font-family: "Raleway", sans-serif;
+      font-weight: 900;
+    }
+
+    @media (min-width: 480px) {
+      body{
+        display: grid;
+        padding: 50px;
+      }
+      .container{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        padding: 30px;
+      }
+      h1{
+        font-size: 14px;
+      }
+      .shape{
+        height: 20vh;
+      }
+      .horizontal{
+        width: 110%;
+        height: 15vh;
+        margin: 10px;
+        display: flex;
+        flex-direction: column;
+        border-radius: 5%;
+      }
+      .box{
+        border-bottom-left-radius: 100px;
+        border-top-right-radius: 100px;
+        border-top-left-radius: 100px;
+        position: relative;
+        bottom: 170px;
+        left: 100px;
+      }
+      footer{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: end;
+        color: white;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="shape">
+      <div class="logo">
+       <img src="./images/logo.svg" alt="logo" />
+      </div>
+      <div class="lined">
+       <div class="document">
+         <img src="./images/icon-document.svg" alt="document" />
+       </div>
+       <div class="folder">
+         <img src="./images/icon-folder.svg" alt="folder" />
+       </div>
+       <div class="upload">
+         <img src="./images/icon-upload.svg" alt="upload" />
+       </div>
+      </div>
+    </div>
+    <div class="horizontal">
+      <h1>You’ve used <span>815 GB</span> of your storage</h1>
+      <div class="bar">
+       <div class="pink">
+        <div class="white">
+          a
+        </div>
+       </div>
+      </div>
+      <div class="space">
+       <h3>0 GB</h3>
+       <h3>1000 GB</h3>
+      </div>
+      <div class="box">
+       <h2>185 GB Left</h2>
+      </div>
+   </div>
+  </div>
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Pradyumna P Nadig</a>.
+  </footer>
+</body>
+</html>
